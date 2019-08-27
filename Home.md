@@ -2,3 +2,61 @@
 
 ## Design – If It's Not Testable, It's Not Designed Well
 
+Good applications in terms of quality are those that have been well designed. A good design means scalability, security, maintainability, and many other desired attributes.
+
+We will explore how TDD leads developers to good design and best practices by implementing the same application using both the traditional and TDD approaches.
+
+The following topics will be covered:
+
+- Design considerations and principles
+- The traditional development process
+- The TDD approach using Hamcrest
+
+### Design Principles
+
+A software design principle is a rule or set of rules that work as a guide for software developers and push them towards smart and maintainable solutions. In other words, design principles are conditions that code must fulfill to be considered objectively well designed.
+
+Most senior developers and experienced programmers know about software design principles and it's very likely that, independently of whether they practice TDD, they are applying them to their daily work. The TDD philosophy encourages programmers—even beginners—to follow some principles and good practices that make code cleaner and more readable. Those practices are enforced by the Red-Green-Refactor cycle.
+
+The Red-Green-Refactor cycle advocates for small feature increments by introducing one test that fails at a time. Programmers add code fragments, as concise and short as possible, so neither the new test or the old ones do not fail anymore. And ultimately, they refactor the code, which consists of cleanup and improvement tasks such as duplication removal or code optimization.
+
+As a result of the process, the code becomes easier to understand and safer to modify in the future. Let's take a look at some of the most popular software design principles.
+
+#### You Ain't Gonna Need It
+YAGNI is the acronym for the You Ain't Gonna Need It principle. It aims to erase all unnecessary code and focuses on the current functionalities, not the future ones. The less code you have, the less code you're going to maintain and the lower the probability that bugs will be introduced.
+
+For more information on YAGNI, visit Martin Fowler's article available at http://martinfowler.com/bliki/Yagni.html
+
+#### Don't Repeat Yourself
+The idea behind the Don't Repeat Yourself (DRY) principle is to reuse the code you previously wrote instead of repeating it. The benefits are less code to maintain and the use of code that you know that already works, which is a great thing. It helps you to discover new abstraction levels inside your code.
+
+For additional information, visit http://en.wikipedia.org/wiki/Don%27t_repeat_yourself.
+
+#### Keep it simple, stupid
+This principle has the confusing acronym of keep it simple, stupid (KISS) and states that things perform their function better if they are kept simple rather than complicated. It was coined by Kelly Johnson.
+
+To read about the story behind this principle, visit http://en.wikipedia.org/wiki/KISS_principle.
+
+#### Occam's razor
+Although Occam's razor is a philosophical principle, not a software engineering one, it is still applicable to what we do. It is very similar to the previous principle, with the main statement being as follows:
+
+"When you have two competing solutions to the same problem, the simpler one is the better."
+– William of Ockham
+For more information on Occam's razor, visit http://en.wikipedia.org/wiki/Occam%27s_razor.
+
+#### SOLID principles
+The word SOLID is an acronym invented by Robert C. Martin for the five basic principles of object-oriented programming. By following these five principles, a developer is more likely to create a great, durable, and maintainable application:
+
+- Single Responsibility Principle: A class should have only a single reason to change.
+- Open-Closed Principle: A class should be open for extension and closed for modification. This is attributed to Bertrand Meyer.
+- Liskov Substitution Principle: This was created by Barbara Liskov, and she says a class should be replaceable by others that extend that class.
+- Interface Segregation Principle: A few specific interfaces are preferable to one general-purpose interface.
+- Dependency Inversion Principle: A class should depend on abstraction instead of implementation. This means that class dependencies must be focused on what is done and forget about how it is done.
+
+For further information on SOLID or other related principles, visit http://butunclebob.com/ArticleS.UncleBob.PrinciplesOfOod.
+
+The first four principles are part of the core of TDD thinking, since they aim to simplify the code we write. The last one is focused on classes construction and dependency relationships in the application assembly process.
+
+All of these principles are applicable and desirable in both test and non-test driven development, because, apart from other benefits, they make our code more maintainable. The proper practical application of them is worth a whole book by itself. While we won't have time to go deep into it, we encourage you to investigate further.
+
+We will see how TDD induces developers to put some of these principles into practice effortlessly. We will implement a small but fully functional version of the famous game Connect 4 with both the TDD and non-TDD approaches. 
