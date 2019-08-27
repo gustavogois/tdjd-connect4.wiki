@@ -60,3 +60,11 @@ The first four principles are part of the core of TDD thinking, since they aim t
 All of these principles are applicable and desirable in both test and non-test driven development, because, apart from other benefits, they make our code more maintainable. The proper practical application of them is worth a whole book by itself. While we won't have time to go deep into it, we encourage you to investigate further.
 
 We will see how TDD induces developers to put some of these principles into practice effortlessly. We will implement a small but fully functional version of the famous game Connect 4 with both the TDD and non-TDD approaches. 
+
+## Connect 4
+
+Connect 4 is a popular, very easy-to-play board game. The rules are limited and simple.
+
+*Connect 4 is a two-player connection game in which the players first choose a color and then take turns dropping colored discs from the top into a seven column, six row, vertically suspended grid. The pieces fall straight down, occupying the next available space within the column. The objective of the game is to connect four of your own discs of the same color next to one another vertically, horizontally, or diagonally, before your opponent connects four of theirs.*
+
+For further information on the game, visit Wikipedia (http://en.wikipedia.org/wiki/Connect_Four).
